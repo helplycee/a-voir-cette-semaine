@@ -1,5 +1,9 @@
 # Historique des recommandations
 
+- 2026-12-07 · Terminale STI2D · Enrico Mattei, le rebelle du pétrole · LCP
+- 2026-12-07 · Terminale STMG · Demain La Havane · Public Sénat
+- 2026-12-07 · Seconde 4 · Au temps des guerres puniques – Rome contre Carthage · Arte
+- 2026-12-07 · Seconde 6 · Charlemagne, de l'empereur au mythe planétaire · Arte
 - 2026-11-30 · Terminale STI2D · Oppenheimer · TF1
 - 2026-11-30 · Terminale STMG · France - Cambodge, si loin, si proche · Public Sénat
 - 2026-11-30 · Seconde 4 · Enfants influenceurs : une vie sur les réseaux · Public Sénat
