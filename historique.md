@@ -1,5 +1,9 @@
 # Historique des recommandations
 
+- 2026-12-14 · Terminale STI2D · L'Iran raconté par ses femmes · Arte
+- 2026-12-14 · Terminale STMG · La dernière bobine, Pierre Schoendoerffer et les images perdues de Diên Biên Phu · LCP
+- 2026-12-14 · Seconde 4 · Le Nom de la rose · Arte
+- 2026-12-14 · Seconde 6 · Byzance, mille ans qui ont changé le monde · Arte
 - 2026-12-07 · Terminale STI2D · Enrico Mattei, le rebelle du pétrole · LCP
 - 2026-12-07 · Terminale STMG · Demain La Havane · Public Sénat
 - 2026-12-07 · Seconde 4 · Au temps des guerres puniques – Rome contre Carthage · Arte
