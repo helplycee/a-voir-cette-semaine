@@ -1,9 +1,9 @@
 # Historique des recommandations
 
 - 2026-12-21 · Terminale STI2D · La tempête se lève · Arte
-- 2026-12-21 · Terminale STMG · Le vieil homme et l'enfant · Arte
-- 2026-12-21 · Seconde 4 · David Attenborough : l'appel de l'océan · Arte
-- 2026-12-21 · Seconde 6 · Enquête au cœur de la jungle colombienne · Arte
+- 2026-12-21 · Terminale STMG · La tempête se lève · Arte
+- 2026-12-21 · Seconde 4 · Le dessous des cartes – Arctique-Antarctique : le monde des pôles · Arte
+- 2026-12-21 · Seconde 6 · Le dessous des cartes – Arctique-Antarctique : le monde des pôles · Arte
 - 2026-12-14 · Terminale STI2D · L'Iran raconté par ses femmes · Arte
 - 2026-12-14 · Terminale STMG · La dernière bobine, Pierre Schoendoerffer et les images perdues de Diên Biên Phu · LCP
 - 2026-12-14 · Seconde 4 · Le Nom de la rose · Arte
