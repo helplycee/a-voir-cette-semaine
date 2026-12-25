@@ -1,5 +1,9 @@
 # Historique des recommandations
 
+- 2026-12-28 · Terminale STI2D · Vietnam – Épisode 1 : Indochine, la fin · Arte
+- 2026-12-28 · Terminale STMG · Vietnam – Épisode 1 : Indochine, la fin · Arte
+- 2026-12-28 · Seconde 4 · Le dessous des cartes – Villes : face aux canicules · Arte
+- 2026-12-28 · Seconde 6 · Le dessous des cartes – Villes : face aux canicules · Arte
 - 2026-12-21 · Terminale STI2D · La tempête se lève · Arte
 - 2026-12-21 · Terminale STMG · La tempête se lève · Arte
 - 2026-12-21 · Seconde 4 · Le dessous des cartes – Arctique-Antarctique : le monde des pôles · Arte
